@@ -101,7 +101,8 @@ body {
 }
 
 /* --- SUBJECT MODULES CARDS --- */
-#modules {
+#modules,
+#beginner {
     margin-bottom: 48px;
 }
 
@@ -267,13 +268,21 @@ figcaption {
 }
 
 /* --- SIDEBAR PANEL WIDGET --- */
+aside {
+    position: sticky;
+    top: 120px;
+    align-self: start;
+}
+
 .panel-widget {
     background-color: #ffffff;
     border: 2px solid #111827;
     border-radius: 24px;
     padding: 28px;
-    position: sticky;
-    top: 120px;
+}
+
+.panel-spaced {
+    margin-top: 24px;
 }
 
 .panel-widget h3 {
@@ -293,6 +302,9 @@ figcaption {
 
 .bulletin-board li {
     margin-bottom: 16px;
+    color: #4b5563;
+    font-size: 13px;
+    font-weight: 500;
 }
 
 .bulletin-board a {
@@ -305,6 +317,17 @@ figcaption {
 
 .bulletin-board a:hover {
     color: #AC946B;
+}
+
+.total-time {
+    margin-top: 8px;
+    padding-top: 12px;
+    border-top: 1px solid #e5e7eb;
+    font-size: 12px;
+    font-weight: 700;
+    color: #111827;
+    text-transform: uppercase;
+    letter-spacing: 1px;
 }
 
 /* --- MATTE BLACK FOOTER --- */
@@ -364,7 +387,7 @@ figcaption {
         grid-template-columns: 1fr;
         gap: 40px;
     }
-    .panel-widget {
+    aside {
         position: static;
     }
 }
